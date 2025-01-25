@@ -10,6 +10,11 @@ See [**Enchantment Definition**](https://minecraft.wiki/w/Enchantment_definition
 > - Do not, I repeat... DO NOT save custom enchantments to variables (Skript will panic trying to load enchantments that aren't registered yet).  
 >   - RAM/Memory and local variables are safe!
 
+# TAG ENTRIES:
+- `is_discoverable` = Will add to the `#minecraft:in_enchanting_table` tag if not cursed or a treasure.  
+With this tag, the enchantment will show in the enchanting table.
+<img width="966" alt="Screenshot 2025-01-24 at 4 55 38 PM" src="https://github.com/user-attachments/assets/83b3c39f-5fd6-43ea-8291-82690912180c" />
+
 # EXAMPLES:
 ## Wither Enchantment
 Will apply a wither effect to mobs hit by a sword/axe enchanted with this.  
