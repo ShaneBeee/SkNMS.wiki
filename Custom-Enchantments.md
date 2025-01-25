@@ -1,7 +1,7 @@
 See [**Enchantment Definition**](https://minecraft.wiki/w/Enchantment_definition) on McWiki for further details.  
 
 > [!WARNING]
-> - Enchantments are not supposed to be created at runtime. This method is super hacky and I highly HIGHLY recommend just using a datapack.  
+> - Enchantments are not supposed to be created at runtime. This method is super hacky and I highly HIGHLY recommend just using a datapack instead.  
 > - You must ensure 1 of 2 things:
 >   - If your spawn keeps loaded in your world, you must make sure no items are in any chests or anything in that area that contain these enchantments.
 >   - Or just make sure to turn off your spawn chunk radius (set the gamerule `spawnChunkRadius` to 0 for all worlds).  
@@ -9,6 +9,14 @@ See [**Enchantment Definition**](https://minecraft.wiki/w/Enchantment_definition
 > - This is due to the fact that these enchantments are registered to Minecraft via Skript AFTER your world/spawn chunks load.  
 > - Do not, I repeat... DO NOT save custom enchantments to variables (Skript will panic trying to load enchantments that aren't registered yet).  
 >   - RAM/Memory and local variables are safe!
+
+> [!IMPORTANT]
+> - Custom enchantments cannot be removed at runtime (a restart is the only way to get rid of them or change them after they're registered).
+> - If you make a change to your custom enchantment, you'll have to restart your server (reloading the script just won't cut it).
+> - At the time of parsing scripts, your custom enchantment won't be acknowledged (in Skript), that will only happen after it actually registers, this is why this returns itself as an enchantment you can save in a variable.
+> - The parsed as expression will work, ex: `\"custom:my_enchant\" parsed as enchantment`.
+> - I did not add an `effects` entry as it's super duper convoluted, and you can handle what your enchantment does via code.
+    
 
 > [!TIP]
 > Minecraft will automatically create enchantment books in the creative menu for your custom enchantments.  
