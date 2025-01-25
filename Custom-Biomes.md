@@ -32,6 +32,52 @@ on load:
 
 </details>
 
+## Colorful Coast
+This biome creates a nice colourful plains looking area.  
+I included some `features` from the Wythers DataPack just to show something different.
+<details>
+  <summary>Code</summary>
+  
+```applescript
+on load:
+	if {-biomes::colorful_coast} is not set:
+		set {-biomes::colorful_coast} to register new biome:
+			id: "my_biomes:colorful_coast"
+			has_precipitation: true
+			temperature: 0.7
+			downfall: 0.8
+			effects:
+				fog_color: rgb(252, 191, 134)
+				water_color: 9614049
+				water_fog_color: rgb(134, 252, 236)
+				sky_color: rgb(85, 247, 220)
+				grass_color: rgb(85, 247, 110)
+				foliage_color: rgb(6, 193, 34)
+				particle: particle option of cherry_leaves with probability 0.005
+			features:
+				underground_ores:
+					apply feature "minecraft:ore_dirt"
+				vegetal_decoration:
+					apply feature "wythers:vegetation/bushes_mediterranean"
+					apply feature "wythers:vegetation/trees_mediterranean_woods"
+					apply feature "wythers:vegetation/placed_random_patch/mediterranean_lilacs"
+					apply feature "minecraft:glow_lichen"
+					apply feature "minecraft:patch_grass_savanna"
+					apply feature "minecraft:patch_tall_grass_2"
+					apply feature "minecraft:brown_mushroom_normal"
+					apply feature "minecraft:red_mushroom_normal"
+					apply feature "minecraft:patch_sugar_cane"
+```
+
+</details>
+
+<details>
+  <summary>Visual Sample</summary>
+
+<img width="966" alt="Screenshot 2025-01-25 at 3 56 21 PM" src="https://github.com/user-attachments/assets/15f68883-4db0-4908-b798-1f1ad4960ab5" />
+
+</details>
+
 ## Cool Forest
 This biome has cool looking grass/leaves, and some falling pale oak leaves.
 <details>
