@@ -10,8 +10,18 @@ See [**Enchantment Definition**](https://minecraft.wiki/w/Enchantment_definition
 > - Do not, I repeat... DO NOT save custom enchantments to variables (Skript will panic trying to load enchantments that aren't registered yet).  
 >   - RAM/Memory and local variables are safe!
 
+# DEFINITION ENTRIES:
+This represents entires that are found in the vanilla [**Enchantment Definition**](https://minecraft.wiki/w/Enchantment_definition).  
+There are so many entries, so I will only go over ones that require special attention.  
+For more detailed information, please see the above mentioned wiki.
+- `id` = Takes in a string to identify your new enchantment, think vanilla \"minecraft:sharpness\".
+- `description` = Takes in a text component (from SkBee) or string, this is how your enchantment will show up in lore.
+- `exclusive_set` = The enchantments your enchantment will not work with. Either a single string (enchantment tag) or a list of enchantments.
+- `supported_items/primary_items` = See wiki for explanations. Either a single string (item tag) or a list of items.
+- `slots` = I don't think this is needed as it would be handled by the effects in Minecraft, which we aren't using here.
+    
 # TAG ENTRIES:
-This represents entires that aren't found in the vanilla [**Enchantment Definition**](https://minecraft.wiki/w/Enchantment_definition), but are used to add your custom enchantment to certain enchantment tags.
+This represents entires that aren't found in the vanilla [**Enchantment Definition**](https://minecraft.wiki/w/Enchantment_definition), but are used to add your custom enchantment to certain enchantment tags.  
 - `is_cursed` = Will add to the `#minecraft:cursed` tag making your item a cursed item.  
 These enchantments have red colored description and cannot be removed with a grindstone.
 - `is_treasure` = Will add to the `#minecraft:treasure` tag.
