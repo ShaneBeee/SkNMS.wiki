@@ -11,6 +11,14 @@ See [**Enchantment Definition**](https://minecraft.wiki/w/Enchantment_definition
 >   - RAM/Memory and local variables are safe!
 
 # TAG ENTRIES:
+This represents entires that aren't found in the vanilla [**Enchantment Definition**](https://minecraft.wiki/w/Enchantment_definition), but are used to add your custom enchantment to certain enchantment tags.
+- `is_cursed` = Will add to the `#minecraft:cursed` tag making your item a cursed item.  
+These enchantments have red colored description and cannot be removed with a grindstone.
+- `is_treasure` = Will add to the `#minecraft:treasure` tag.
+- `is_tradeable` = Will add to the `#minecraft:treasure` and `#minecraft:double_trade_price` tags.
+- `is_on_random_loot` = Will add to the `#minecraft:on_random_loot` tag and can be found on naturally generated equipment from loot tables.
+- `is_on_mob_spawn_equipment` = If not a treasure, will add to the `#minecraft:on_mob_spawn_equipment` tag and can be found on spawned mobs' equipment.
+- `is_on_traded_equipment` = If not a treasure, will add to the `#minecraft:on_traded_equipment` tag and can be found on equipment sold by villagers.
 - `is_discoverable` = Will add to the `#minecraft:in_enchanting_table` tag if not cursed or a treasure.  
 With this tag, the enchantment will show in the enchanting table.
 <img width="966" alt="Screenshot 2025-01-24 at 4 55 38 PM" src="https://github.com/user-attachments/assets/83b3c39f-5fd6-43ea-8291-82690912180c" />
