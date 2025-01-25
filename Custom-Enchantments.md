@@ -1,4 +1,12 @@
-hold
+> [!WARNING]
+> - Enchantments are not supposed to be created at runtime. This method is super hacky and I highly HIGHLY recommend just using a datapack.  
+> - You must ensure 1 of 2 things:
+>   - If your spawn keeps loaded in your world, you must make sure no items are in any chests or anything in that area that contain these enchantments.
+>   - Or just make sure to turn off your spawn chunk radius (set the gamerule `spawnChunkRadius` to 0 for all worlds).  
+> 
+> - This is due to the fact that these enchantments are registered to Minecraft via Skript AFTER your world/spawn chunks load.  
+> - Do not, I repeat... DO NOT save custom enchantments to variables (Skript will panic trying to load enchantments that aren't registered yet).  
+>   - RAM/Memory and local variables are safe!
 
 # EXAMPLES:
 ## Wither Enchantment
