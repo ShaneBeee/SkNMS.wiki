@@ -46,7 +46,12 @@ These enchantments have red colored description and cannot be removed with a gri
 - `is_on_traded_equipment` = If not a treasure, will add to the `#minecraft:on_traded_equipment` tag and can be found on equipment sold by villagers.
 - `is_discoverable` = Will add to the `#minecraft:in_enchanting_table` tag if not cursed or a treasure.  
 With this tag, the enchantment will show in the enchanting table.
+<details>
+ <summary>Ingame example</summary>
+
 <img width="966" alt="Screenshot 2025-01-24 at 4 55 38 PM" src="https://github.com/user-attachments/assets/83b3c39f-5fd6-43ea-8291-82690912180c" />
+
+</details>
 
 # EXAMPLES:
 ## Wither Enchantment
