@@ -61,3 +61,35 @@ on load:
 <img width="966" alt="Screenshot 2025-01-25 at 11 53 46 AM" src="https://github.com/user-attachments/assets/621c7933-df82-4052-8158-5065d1ab6eca" />
 
 </details>
+
+## Moonlight Valley
+This is a copy of [**Terralith's Moonlight Valley**](https://github.com/Stardust-Labs-MC/Terralith/blob/1.20/data/terralith/worldgen/biome/moonlight_valley.json) but re-made in Skript.  
+Obviously this would be missing the generation details of Terralith's biome, but it has the same colours.
+<details>
+  <summary>Code</summary>
+  
+```applescript
+on load:
+	if {-biomes::moonlight_valley} is not set:
+		set {-biomes::moonlight_valley} to register new biome:
+			id: "my_biomes:moonlight_valley"
+			has_precipitation: true
+			temperature: 0.7
+			downfall: 0.8
+			effects:
+				fog_color: 12638463
+				water_color: 9614049
+				water_fog_color: 329011
+				sky_color: 7972607
+				grass_color: 10400481
+				foliage_color: 8177813
+```
+
+</details>
+
+<details>
+  <summary>Visual Sample</summary>
+
+<img width="966" alt="Screenshot 2025-01-25 at 12 04 52 PM" src="https://github.com/user-attachments/assets/2230a45f-a82e-4393-b9e6-d0f218a9e91f" />
+
+</details>
