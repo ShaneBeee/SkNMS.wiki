@@ -36,3 +36,27 @@ on damage of mob by player:
 		apply wither to victim for {_time}
 
 ```
+
+## Green Thumb Enchantment
+Replant a broken crop block when broken with a hoe with this enchantment.
+```AppleScript
+on load:
+	if {-enchantment::greenthumb} is not set:
+		set {-enchantment::greenthumb} to register enchantment:
+			id: "my_pack:green_thumb"
+			description: "<light green>Green Thumb"
+			max_level: 1
+			supported_items: "#minecraft:hoes"
+
+on break:
+	if event-block is tagged as block tag "minecraft:crops":
+		set {_level} to enchantment level of {-enchantment::greenthumb} of player's tool
+		if all:
+			{_level} > 0
+			age of event-block = max age of event-block
+		then:
+			set {_data} to blockdata of event-block
+			set blockdata tag "age" of {_data} to 0
+			wait 5 tick
+			set event-block to {_data}
+```
