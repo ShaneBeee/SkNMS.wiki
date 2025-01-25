@@ -1,3 +1,5 @@
+See [**Enchantment Definition**](https://minecraft.wiki/w/Enchantment_definition) on McWiki for further details.  
+
 > [!WARNING]
 > - Enchantments are not supposed to be created at runtime. This method is super hacky and I highly HIGHLY recommend just using a datapack.  
 > - You must ensure 1 of 2 things:
