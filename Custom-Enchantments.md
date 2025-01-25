@@ -10,6 +10,13 @@ See [**Enchantment Definition**](https://minecraft.wiki/w/Enchantment_definition
 > - Do not, I repeat... DO NOT save custom enchantments to variables (Skript will panic trying to load enchantments that aren't registered yet).  
 >   - RAM/Memory and local variables are safe!
 
+> [!TIP]
+> Minecraft will automatically create enchantment books in the creative menu for your custom enchantments.  
+> <details>
+>  <summary>See example</summary>
+> <img width="966" alt="Screenshot 2025-01-24 at 5 09 27 PM" src="https://github.com/user-attachments/assets/4cb1ba60-18a5-42be-ac80-98ac38345e16" />
+> </details>
+
 # DEFINITION ENTRIES:
 This represents entires that are found in the vanilla [**Enchantment Definition**](https://minecraft.wiki/w/Enchantment_definition).  
 There are so many entries, so I will only go over ones that require special attention.  
@@ -22,7 +29,7 @@ For more detailed information, please see the above mentioned wiki.
     
 # TAG ENTRIES:
 This represents entires that aren't found in the vanilla [**Enchantment Definition**](https://minecraft.wiki/w/Enchantment_definition), but are used to add your custom enchantment to certain enchantment tags.  
-- `is_cursed` = Will add to the `#minecraft:cursed` tag making your item a cursed item.  
+- `is_cursed` = Will add to the `#minecraft:curse` tag making your item a cursed item.  
 These enchantments have red colored description and cannot be removed with a grindstone.
 - `is_treasure` = Will add to the `#minecraft:treasure` tag.
 - `is_tradeable` = Will add to the `#minecraft:treasure` and `#minecraft:double_trade_price` tags.
