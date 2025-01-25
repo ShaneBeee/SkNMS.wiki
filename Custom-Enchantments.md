@@ -74,8 +74,6 @@ on load:
 			description: "<#1277A4>Blinder"
 			max_level: 5
 			supported_items: "#minecraft:enchantable/sharp_weapon"
-			primary_items: "#minecraft:enchantable/sword"
-			exclusive_set: "#minecraft:exclusive_set/damage"
 			weight: 5
 			min_cost_base: 25
 			min_cost_per_level_above_first: 11
