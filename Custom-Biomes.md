@@ -1,5 +1,37 @@
 # EXAMPLES:
 
+## Burnt Forest
+This biome has burnt looking grass/leaves, and some falling ash.
+<details>
+  <summary>Code</summary>
+  
+```applescript
+on load:
+	if {-biomes::burnt_forest} is not set:
+		set {-biomes::burnt_forest} to register new biome:
+			id: "my_biomes:burnt_forest"
+			has_precipitation: true
+			temperature: 0.7
+			downfall: 0.8
+			effects:
+				fog_color: 12638463
+				water_color: 9614049
+				water_fog_color: 329011
+				sky_color: 7972607
+				grass_color: 12295008
+				foliage_color: 7435380
+				particle: particle option of white_ash with probability 1
+```
+
+</details>
+
+<details>
+  <summary>Visual Sample</summary>
+
+<img width="966" alt="Screenshot 2025-01-25 at 1 17 42 PM" src="https://github.com/user-attachments/assets/4ab11c4c-1bee-4c92-aaa4-ffbd2ef0e9ea" />
+
+</details>
+
 ## Swampy Swamp
 This biome has similarities to the vanilla swamp biome, but with a yellowish water, brown leaves, and a yellow fog.
 <details>
