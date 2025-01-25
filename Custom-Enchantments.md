@@ -38,7 +38,7 @@ on damage of mob by player:
 ```
 
 ## Green Thumb Enchantment
-Replant a broken crop block when broken with a hoe with this enchantment.
+Replant a broken fully grown crop block when broken with a hoe with this enchantment.
 ```AppleScript
 on load:
 	if {-enchantment::greenthumb} is not set:
@@ -57,6 +57,6 @@ on break:
 		then:
 			set {_data} to blockdata of event-block
 			set blockdata tag "age" of {_data} to 0
-			wait 5 tick
+			wait 5 ticks
 			set event-block to {_data}
 ```
