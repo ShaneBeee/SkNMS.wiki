@@ -32,6 +32,38 @@ on load:
 
 </details>
 
+## Cool Forest
+This biome has cool looking grass/leaves, and some falling pale oak leaves.
+<details>
+  <summary>Code</summary>
+  
+```applescript
+on load:
+	if {-biomes::cool_forest} is not set:
+		set {-biomes::cool_forest} to register new biome:
+			id: "my_biomes:cool_forest"
+			has_precipitation: true
+			temperature: 0.7
+			downfall: 0.8
+			effects:
+				fog_color: 12638463
+				water_color: 9614049
+				water_fog_color: 329011
+				sky_color: 7972607
+				grass_color: 9617074
+				foliage_color: 45188
+				particle: particle option of pale_oak_leaves with probability 0.003
+```
+
+</details>
+
+<details>
+  <summary>Visual Sample</summary>
+
+<img width="966" alt="Screenshot 2025-01-25 at 1 20 37 PM" src="https://github.com/user-attachments/assets/acc5238b-aa0f-44f9-ac99-10640bdc5079" />
+
+</details>
+
 ## Mars
 This biome comes with red grass, swampy green trees and a fuzzy peach looking sky.
 <details>
