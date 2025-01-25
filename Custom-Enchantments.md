@@ -3,7 +3,7 @@ hold
 # EXAMPLES:
 ## Wither Enchantment
 Will apply a wither effect to mobs hit by a sword/axe enchanted with this.  
-The level of the enchantment will determine how long to add for (3 seconds * level).
+The level of the enchantment will determine how long to add the effect for (3 seconds * level).
 ```AppleScript
 on load:
 	if {-enchantment::wither} is not set:
