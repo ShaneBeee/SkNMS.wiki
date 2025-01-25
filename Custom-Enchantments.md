@@ -62,3 +62,30 @@ on break:
 			wait 5 ticks
 			set event-block to {_data}
 ```
+
+## Blinder Enchantment
+Will apply a blindness effect to players hit by a sword/axe enchanted with this.  
+The level of the enchantment will determine how long to add the effect for (5 seconds * level).
+```AppleScript
+on load:
+	if {-enchantment::blinder} is not set:
+		set {-enchantment::blinder} to register enchantment:
+			id: "my_pack:blinder"
+			description: "<#1277A4>Blinder"
+			max_level: 5
+			supported_items: "#minecraft:enchantable/sharp_weapon"
+			primary_items: "#minecraft:enchantable/sword"
+			exclusive_set: "#minecraft:exclusive_set/damage"
+			weight: 5
+			min_cost_base: 25
+			min_cost_per_level_above_first: 11
+			max_cost_base: 40
+			max_cost_per_level_above_first: 11
+			is_discoverable: true
+
+on damage of player:
+	set {_level} to enchantment level of {-enchantment::blinder} of attacker's tool
+	if {_level} > 0:
+		set {_time} to "%{_level} * 5% seconds" parsed as timespan
+		apply blindness to victim for {_time}
+```
