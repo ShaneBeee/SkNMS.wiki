@@ -56,7 +56,10 @@ on load:
 				particle: particle option of cherry_leaves with probability 0.005
 			features:
 				underground_ores:
+					# Quite the boring mining experience, yeah?
 					apply feature "minecraft:ore_dirt"
+					apply feature "minecraft:ore_coal_upper"
+					apply feature "minecraft:ore_coal_lower"
 				vegetal_decoration:
 					apply feature "wythers:vegetation/bushes_mediterranean"
 					apply feature "wythers:vegetation/trees_mediterranean_woods"
