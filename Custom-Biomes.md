@@ -6,21 +6,20 @@ This biome has burnt looking grass/leaves, and some falling ash.
   <summary>Code</summary>
   
 ```applescript
-on load:
-	if {-biomes::burnt_forest} is not set:
-		set {-biomes::burnt_forest} to register new biome:
-			id: "my_biomes:burnt_forest"
-			has_precipitation: true
-			temperature: 0.7
-			downfall: 0.8
-			effects:
-				fog_color: 12638463
-				water_color: 9614049
-				water_fog_color: 329011
-				sky_color: 7972607
-				grass_color: 12295008
-				foliage_color: 7435380
-				particle: particle option of white_ash with probability 1
+registry registration:
+    register new biome:
+        id: "my_biomes:burnt_forest"
+        has_precipitation: true
+        temperature: 0.7
+        downfall: 0.8
+        effects:
+            fog_color: 12638463
+            water_color: 9614049
+            water_fog_color: 329011
+            sky_color: 7972607
+            grass_color: 12295008
+            foliage_color: 7435380
+            particle: particle option of white_ash with probability 1
 ```
 
 </details>
@@ -39,37 +38,36 @@ I included some `features` from the Wythers DataPack just to show something diff
   <summary>Code</summary>
   
 ```applescript
-on load:
-	if {-biomes::colorful_coast} is not set:
-		set {-biomes::colorful_coast} to register new biome:
-			id: "my_biomes:colorful_coast"
-			has_precipitation: true
-			temperature: 0.7
-			downfall: 0.8
-			effects:
-				fog_color: rgb(252, 191, 134)
-				water_color: 9614049
-				water_fog_color: rgb(134, 252, 236)
-				sky_color: rgb(85, 247, 220)
-				grass_color: rgb(85, 247, 110)
-				foliage_color: rgb(6, 193, 34)
-				particle: particle option of cherry_leaves with probability 0.005
-			features:
-				underground_ores:
-					# Quite the boring mining experience, yeah?
-					apply feature "minecraft:ore_dirt"
-					apply feature "minecraft:ore_coal_upper"
-					apply feature "minecraft:ore_coal_lower"
-				vegetal_decoration:
-					apply feature "wythers:vegetation/bushes_mediterranean"
-					apply feature "wythers:vegetation/trees_mediterranean_woods"
-					apply feature "wythers:vegetation/placed_random_patch/mediterranean_lilacs"
-					apply feature "minecraft:glow_lichen"
-					apply feature "minecraft:patch_grass_savanna"
-					apply feature "minecraft:patch_tall_grass_2"
-					apply feature "minecraft:brown_mushroom_normal"
-					apply feature "minecraft:red_mushroom_normal"
-					apply feature "minecraft:patch_sugar_cane"
+registry registration:
+    register new biome:
+        id: "my_biomes:colorful_coast"
+        has_precipitation: true
+        temperature: 0.7
+        downfall: 0.8
+        effects:
+            fog_color: rgb(252, 191, 134)
+            water_color: 9614049
+            water_fog_color: rgb(134, 252, 236)
+            sky_color: rgb(85, 247, 220)
+            grass_color: rgb(85, 247, 110)
+            foliage_color: rgb(6, 193, 34)
+            particle: particle option of cherry_leaves with probability 0.005
+        features:
+            underground_ores:
+                # Quite the boring mining experience, yeah?
+                apply feature "minecraft:ore_dirt"
+                apply feature "minecraft:ore_coal_upper"
+                apply feature "minecraft:ore_coal_lower"
+            vegetal_decoration:
+                apply feature "wythers:vegetation/bushes_mediterranean"
+                apply feature "wythers:vegetation/trees_mediterranean_woods"
+                apply feature "wythers:vegetation/placed_random_patch/mediterranean_lilacs"
+                apply feature "minecraft:glow_lichen"
+                apply feature "minecraft:patch_grass_savanna"
+                apply feature "minecraft:patch_tall_grass_2"
+                apply feature "minecraft:brown_mushroom_normal"
+                apply feature "minecraft:red_mushroom_normal"
+                apply feature "minecraft:patch_sugar_cane"
 ```
 
 </details>
@@ -87,21 +85,20 @@ This biome has cool looking grass/leaves, and some falling pale oak leaves.
   <summary>Code</summary>
   
 ```applescript
-on load:
-	if {-biomes::cool_forest} is not set:
-		set {-biomes::cool_forest} to register new biome:
-			id: "my_biomes:cool_forest"
-			has_precipitation: true
-			temperature: 0.7
-			downfall: 0.8
-			effects:
-				fog_color: 12638463
-				water_color: 9614049
-				water_fog_color: 329011
-				sky_color: 7972607
-				grass_color: 9617074
-				foliage_color: 45188
-				particle: particle option of pale_oak_leaves with probability 0.003
+registry registration:
+    register new biome:
+        id: "my_biomes:cool_forest"
+        has_precipitation: true
+        temperature: 0.7
+        downfall: 0.8
+        effects:
+            fog_color: 12638463
+            water_color: 9614049
+            water_fog_color: 329011
+            sky_color: 7972607
+            grass_color: 9617074
+            foliage_color: 45188
+            particle: particle option of pale_oak_leaves with probability 0.003
 ```
 
 </details>
@@ -119,20 +116,19 @@ This biome comes with red grass, swampy green trees and a fuzzy peach looking sk
   <summary>Code</summary>
   
 ```applescript
-on load:
-	if {-biomes::mars} is not set:
-		set {-biomes::mars} to register new biome:
-			id: "my_biomes:mars"
-			has_precipitation: false
-			temperature: 0.8
-			downfall: 0.4
-			effects:
-				fog_color: 16728403
-				water_color: 65426
-				water_fog_color: 329011
-				sky_color: 16753935
-				grass_color: 16732160
-				foliage_color: 15527168
+registry registration:
+    register new biome:
+        id: "my_biomes:mars"
+        has_precipitation: false
+        temperature: 0.8
+        downfall: 0.4
+        effects:
+            fog_color: 16728403
+            water_color: 65426
+            water_fog_color: 329011
+            sky_color: 16753935
+            grass_color: 16732160
+            foliage_color: 15527168
 ```
 
 </details>
@@ -151,20 +147,19 @@ Obviously this would be missing the generation details of Terralith's biome, but
   <summary>Code</summary>
   
 ```applescript
-on load:
-	if {-biomes::moonlight_valley} is not set:
-		set {-biomes::moonlight_valley} to register new biome:
-			id: "my_biomes:moonlight_valley"
-			has_precipitation: true
-			temperature: 0.7
-			downfall: 0.8
-			effects:
-				fog_color: 12638463
-				water_color: 9614049
-				water_fog_color: 329011
-				sky_color: 7972607
-				grass_color: 10400481
-				foliage_color: 8177813
+registry registration:
+    register new biome:
+        id: "my_biomes:moonlight_valley"
+        has_precipitation: true
+        temperature: 0.7
+        downfall: 0.8
+        effects:
+            fog_color: 12638463
+            water_color: 9614049
+            water_fog_color: 329011
+            sky_color: 7972607
+            grass_color: 10400481
+            foliage_color: 8177813
 ```
 
 </details>
@@ -182,20 +177,19 @@ This biome has similarities to the vanilla swamp biome, but with a yellowish wat
   <summary>Code</summary>
   
 ```applescript
-on load:
-	if {-biomes::swampy_swamp} is not set:
-		set {-biomes::swampy_swamp} to register new biome:
-			id: "my_biomes:swampy_swamp"
-			has_precipitation: true
-			temperature: 2.0
-			downfall: 1.0
-			effects:
-				fog_color: rgb(227, 246, 156)
-				water_color: rgb(188, 225, 102)
-				water_fog_color: rgb(159,240,215)
-				sky_color: rgb(156, 246, 223)
-				foliage_color: rgb(156, 120, 9)
-				grass_color_modifier: "swamp"
+registry registration:
+    register new biome:
+        id: "my_biomes:swampy_swamp"
+        has_precipitation: true
+        temperature: 2.0
+        downfall: 1.0
+        effects:
+            fog_color: rgb(227, 246, 156)
+            water_color: rgb(188, 225, 102)
+            water_fog_color: rgb(159,240,215)
+            sky_color: rgb(156, 246, 223)
+            foliage_color: rgb(156, 120, 9)
+            grass_color_modifier: "swamp"
 ```
 
 </details>

@@ -13,8 +13,6 @@ See [**Enchantment Definition**](https://minecraft.wiki/w/Enchantment_definition
 > [!IMPORTANT]
 > - Custom enchantments cannot be removed at runtime (a restart is the only way to get rid of them or change them after they're registered).
 > - If you make a change to your custom enchantment, you'll have to restart your server (reloading the script just won't cut it).
-> - At the time of parsing scripts, your custom enchantment won't be acknowledged (in Skript), that will only happen after it actually registers, this is why this returns itself as an enchantment you can save in a variable.
-> - The parsed as expression will work, ex: `\"custom:my_enchant\" parsed as enchantment`.
 > - I did not add an `effects` entry as it's super duper convoluted, and you can handle what your enchantment does via code.
     
 
@@ -61,24 +59,23 @@ The level of the enchantment will determine how long to add the effect for (3 se
   <summary>Code</summary>
 
 ```AppleScript
-on load:
-	if {-enchantment::wither} is not set:
-		set {-enchantment::wither} to register enchantment:
-			id: "my_pack:wither"
-			description: "<light red>Wither"
-			supported_items: "#minecraft:enchantable/sharp_weapon"
-			primary_items: "#minecraft:enchantable/sword"
-			exclusive_set: "#minecraft:exclusive_set/damage"
-			max_level: 5
-			weight: 10
-			min_cost_base: 1
-			min_cost_per_level_above_first: 11
-			max_cost_base: 21
-			max_cost_per_level_above_first: 11
-			is_discoverable: true
+registry registration:
+    register enchantment:
+        id: "my_pack:wither"
+        description: "<light red>Wither"
+        supported_items: "#minecraft:enchantable/sharp_weapon"
+        primary_items: "#minecraft:enchantable/sword"
+        exclusive_set: "#minecraft:exclusive_set/damage"
+        max_level: 5
+        weight: 10
+        min_cost_base: 1
+        min_cost_per_level_above_first: 11
+        max_cost_base: 21
+        max_cost_per_level_above_first: 11
+        is_discoverable: true
 
 on damage of mob by player:
-	set {_level} to enchantment level of {-enchantment::wither} of attacker's tool
+	set {_level} to enchantment level of my_pack:wither of attacker's tool
 	if {_level} > 0:
 		set {_time} to "%{_level} * 3% seconds" parsed as timespan
 		apply wither to victim for {_time}
@@ -93,17 +90,16 @@ Replant a broken fully grown crop block when broken with a hoe with this enchant
   <summary>Code</summary>
 
 ```AppleScript
-on load:
-	if {-enchantment::greenthumb} is not set:
-		set {-enchantment::greenthumb} to register enchantment:
-			id: "my_pack:green_thumb"
-			description: "<light green>Green Thumb"
-			max_level: 1
-			supported_items: "#minecraft:hoes"
+registry registration:
+    register enchantment:
+        id: "my_pack:green_thumb"
+        description: "<light green>Green Thumb"
+        max_level: 1
+        supported_items: "#minecraft:hoes"
 
 on break:
 	if event-block is tagged as block tag "minecraft:crops":
-		set {_level} to enchantment level of {-enchantment::greenthumb} of player's tool
+		set {_level} to enchantment level of my_pack:green_thumb of player's tool
 		if all:
 			{_level} > 0
 			age of event-block = max age of event-block
@@ -123,22 +119,21 @@ The level of the enchantment will determine how long to add the effect for (5 se
   <summary>Code</summary>
 
 ```AppleScript
-on load:
-	if {-enchantment::blinder} is not set:
-		set {-enchantment::blinder} to register enchantment:
-			id: "my_pack:blinder"
-			description: "<#1277A4>Blinder"
-			max_level: 5
-			supported_items: "#minecraft:enchantable/sharp_weapon"
-			weight: 5
-			min_cost_base: 25
-			min_cost_per_level_above_first: 11
-			max_cost_base: 40
-			max_cost_per_level_above_first: 11
-			is_discoverable: true
+registry registration:
+    register enchantment:
+        id: "my_pack:blinder"
+        description: "<#1277A4>Blinder"
+        max_level: 5
+        supported_items: "#minecraft:enchantable/sharp_weapon"
+        weight: 5
+        min_cost_base: 25
+        min_cost_per_level_above_first: 11
+        max_cost_base: 40
+        max_cost_per_level_above_first: 11
+        is_discoverable: true
 
 on damage of player:
-	set {_level} to enchantment level of {-enchantment::blinder} of attacker's tool
+	set {_level} to enchantment level of my_pack:blinder of attacker's tool
 	if {_level} > 0:
 		set {_time} to "%{_level} * 5% seconds" parsed as timespan
 		apply blindness to victim for {_time}
@@ -152,23 +147,22 @@ When breaking a block with a pickaxe with this enchantment, blocks in a radius o
   <summary>Code</summary>
 
 ```AppleScript
-on load:
-	if {-enchantment::explosion} is not set:
-		set {-enchantment::explosion} to register enchantment:
-			id: "my_pack:explosion"
-			description: "Explosion"
-			max_level: 3
-			supported_items: "#minecraft:pickaxes"
-			exclusive_set: minecraft:efficiency
-			weight: 5
-			min_cost_base: 25
-			min_cost_per_level_above_first: 11
-			max_cost_base: 40
-			max_cost_per_level_above_first: 11
-			is_discoverable: true
+registry registration:
+    register enchantment:
+        id: "my_pack:explosion"
+        description: "Explosion"
+        max_level: 3
+        supported_items: "#minecraft:pickaxes"
+        exclusive_set: minecraft:efficiency
+        weight: 5
+        min_cost_base: 25
+        min_cost_per_level_above_first: 11
+        max_cost_base: 40
+        max_cost_per_level_above_first: 11
+        is_discoverable: true
 
 on break:
-	set {_level} to enchantment level of {-enchantment::explosion} of player's tool
+	set {_level} to enchantment level of my_pack:explosion of player's tool
 	if {_level} > 0:
 		set {_loc} to location of event-block
 		set {_v1} to vector({_level}, {_level}, {_level})
