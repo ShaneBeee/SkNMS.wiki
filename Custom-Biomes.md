@@ -32,42 +32,61 @@ registry registration:
 </details>
 
 ## Colorful Coast
-This biome creates a nice colourful plains looking area.  
-I included some `features` from the Wythers DataPack just to show something different.
+This biome creates a funky little coast with some deltas and nice vegetation. 
+I included some `features` from the Wythers DataPack as well as my owwn custom DataPack called Beer, just to show something different.
 <details>
   <summary>Code</summary>
   
 ```applescript
 registry registration:
-    register new biome:
-        id: "my_biomes:colorful_coast"
-        has_precipitation: true
-        temperature: 0.7
-        downfall: 0.8
-        effects:
-            fog_color: rgb(252, 191, 134)
-            water_color: 9614049
-            water_fog_color: rgb(134, 252, 236)
-            sky_color: rgb(85, 247, 220)
-            grass_color: rgb(85, 247, 110)
-            foliage_color: rgb(6, 193, 34)
-            particle: particle option of cherry_leaves with probability 0.005
-        features:
-            underground_ores:
-                # Quite the boring mining experience, yeah?
-                apply feature "minecraft:ore_dirt"
-                apply feature "minecraft:ore_coal_upper"
-                apply feature "minecraft:ore_coal_lower"
-            vegetal_decoration:
-                apply feature "wythers:vegetation/bushes_mediterranean"
-                apply feature "wythers:vegetation/trees_mediterranean_woods"
-                apply feature "wythers:vegetation/placed_random_patch/mediterranean_lilacs"
-                apply feature "minecraft:glow_lichen"
-                apply feature "minecraft:patch_grass_savanna"
-                apply feature "minecraft:patch_tall_grass_2"
-                apply feature "minecraft:brown_mushroom_normal"
-                apply feature "minecraft:red_mushroom_normal"
-                apply feature "minecraft:patch_sugar_cane"
+	register new biome:
+		id: "skbee:colorful_coast"
+		has_precipitation: true
+		temperature: 0.7
+		downfall: 0.8
+		effects:
+			fog_color: rgb(252, 191, 134)
+			water_color: rgb(91, 153, 211)
+			water_fog_color: rgb(134, 252, 236)
+			sky_color: rgb(85, 247, 220)
+			grass_color: rgb(91, 211, 110)
+			foliage_color: rgb(6, 193, 34)
+			particle: particle option of cherry_leaves with probability 0.0005
+		spawners:
+			creature:
+				apply spawner for frog, armadillo with weight 10 with min count 1 and max count 2
+			monster:
+				apply spawner for illusioner with weight 1 and with min count 1
+				apply spawner for zombie, skeleton and creeper with weight 3 and with min count 1
+		tags:
+			apply to tag "minecraft:has_structure/swamp_hut"
+			apply to tag "minecraft:has_structure/shipwreck_beached"
+			apply to tag "minecraft:has_structure/ocean_ruin_warm"
+			apply to tag "minecraft:is_beach"
+		features:
+			raw_generation:
+				apply feature "wythers:terrain/placed_random_patch/diorite_cliffs"
+				apply feature "beer:delta/coastal_delta"
+			underground_ores:
+				apply feature "beer:vegetation/patch_water_leaves"
+				apply feature "minecraft:ore_dirt"
+				apply feature "minecraft:ore_coal_upper"
+				apply feature "minecraft:ore_coal_lower"
+				apply feature "minecraft:disk_sand"
+				apply feature "minecraft:disk_clay"
+				apply feature "minecraft:disk_gravel"
+			vegetal_decoration:
+				apply feature "beer:tree/palm_beach_palm"
+				apply feature "wythers:vegetation/placed_random_patch/large_ferns_dense_forests"
+				apply feature "wythers:vegetation/bushes_azaleas"
+				apply feature "wythers:vegetation/placed_random_patch/dark_oak_roots"
+				apply feature "wythers:terrain/placed_random_patch/mossify_grass"
+				apply feature "wythers:vegetation/bushes_mediterranean"
+				apply feature "wythers:vegetation/placed_random_patch/mediterranean_lilacs"
+				apply feature "wythers:vegetation/placed_random_patch/dripleaves_bayou"
+				apply feature "minecraft:glow_lichen"
+				apply feature "minecraft:patch_grass_savanna"
+				apply feature "minecraft:seagrass_normal"
 ```
 
 </details>
