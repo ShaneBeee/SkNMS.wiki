@@ -95,6 +95,8 @@ registry registration:
   <summary>Visual Sample</summary>
 
 <img width="966" alt="Screenshot 2025-01-28 at 4 00 43 PM" src="https://github.com/user-attachments/assets/9b529744-0e75-4e7d-a955-519c3ca432aa" />
+<img width="966" alt="Screenshot 2025-01-28 at 4 05 28 PM" src="https://github.com/user-attachments/assets/f4bc00ea-c5a3-4dbc-901f-a86c34b4f7e1" />
+
 
 </details>
 
