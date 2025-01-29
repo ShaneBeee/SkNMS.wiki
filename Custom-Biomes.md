@@ -1,8 +1,8 @@
 Looking to create a custom biome? Well you came to the right place.
 
 > [!WARNING]
-> It is advised to not set custom biomes in any area (such as spawn) in any world that loads by default.
-> The world will load before your custom biome registers.
+> It is advised to not set custom biomes in any area (such as spawn) in any world that loads by default.  
+> The world will load before your custom biome registers.  
 > If you have a spawn area with your custom biome load before, then it will fail and default back to whatever vanilla decides.
 
 ## Docs:
