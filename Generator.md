@@ -1,6 +1,13 @@
 # EXAMPLE:
-This example uses some features from an upcoming release of SkBee.   
-Hopefully I can get that release out soon.
+> [!CAUTION]
+> This example uses some features from an upcoming release of SkBee.   
+> Hopefully I can get that release out soon.
+
+> [!IMPORTANT]
+> Addons required for this example:
+> - SkBee (unreleased future version)
+> - SkNMS (Obviously)
+> - Skript-Reflect (For the custom expressions, could be done without but I found it easier to break up the biome sections)
 
 This is an example of a world generator created in SkBee, that uses custom biomes created with SkNMS.
 
