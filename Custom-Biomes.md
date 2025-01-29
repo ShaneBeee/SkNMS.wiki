@@ -1,7 +1,7 @@
 Looking to create a custom biome? Well you came to the right place.
 
 ## Docs:
-- Register a [**custom biome**](https://skripthub.net/docs/?id=13000) in the [**registry registration structure**](https://skripthub.net/docs/?id=13061)
+- Register a custom biome using the [**biome definition registration section**](https://skripthub.net/docs/?id=13000) in the [**registry registration structure**](https://skripthub.net/docs/?id=13061)
 - Apply some nice effects to your biome using the [**biome effects section**](https://skripthub.net/docs/?id=12999) in the biome definition `effects` section.
 - Apply features to your biome using the [**feature types sections**](https://skripthub.net/docs/?id=13059) and [**apply feature effect**](https://skripthub.net/docs/?id=13054) in the biome definition `features` section.
 - Decide which mobs spawn in your biomes using the [**spawners categories sections**](https://skripthub.net/docs/?id=13060) and the [**apply spawner effect**](https://skripthub.net/docs/?id=13055) in the biome definition `spawners` section.
