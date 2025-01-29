@@ -192,6 +192,57 @@ registry registration:
 
 </details>
 
+## Palm Beach
+This biome is a simple little beach biome with some palm trees and thirst quenching deltas.
+<details>
+  <summary>Code</summary>
+
+```applescript
+registry registration:
+	register new biome:
+		id: "skbee:palm_beach"
+		has_precipitation: false
+		temperature: 2.0
+		downfall: 0.0
+		effects:
+			fog_color: rgb(252, 191, 134)
+			water_color: rgb(91, 153, 211)
+			water_fog_color: rgb(134, 252, 236)
+			sky_color: rgb(85, 247, 220)
+			grass_color: rgb(91, 211, 110)
+			foliage_color: rgb(6, 193, 34)
+		spawners:
+			creature:
+				apply spawner for frog with weight 15 and with min count 2
+		tags:
+			apply to tag "minecraft:has_structure/village_desert"
+		features:
+			raw_generation:
+				apply feature "wythers:terrain/placed_random_patch/diorite_cliffs"
+				apply feature "beer:terrain/grass_to_sand"
+				apply feature "beer:delta/beach_delta"
+			underground_ores:
+				apply feature "minecraft:ore_dirt"
+				apply feature "minecraft:ore_coal_upper"
+				apply feature "minecraft:ore_coal_lower"
+				apply feature "minecraft:disk_sand"
+				apply feature "minecraft:disk_clay"
+				apply feature "minecraft:disk_gravel"
+			vegetal_decoration:
+				apply feature "beer:tree/palm_beach_palm"
+				apply feature "minecraft:patch_waterlily"
+				apply feature "beer:vegetation/patch_small_dripleaf"
+```
+
+</details>
+
+<details>
+  <summary>Visual Sample</summary>
+
+<img width="966" alt="Screenshot 2025-01-25 at 11 34 48 AM" src="https://github.com/user-attachments/assets/b4dd28eb-d5bb-4d63-bc0d-481d11a79f53" />
+
+</details>
+
 ## Swampy Swamp
 This biome has similarities to the vanilla swamp biome, but with a yellowish water, brown leaves, and a yellow fog.
 <details>
