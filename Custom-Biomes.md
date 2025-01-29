@@ -1,5 +1,10 @@
 Looking to create a custom biome? Well you came to the right place.
 
+> [!WARNING]
+> It is advised to not set custom biomes in any area (such as spawn) in any world that loads by default.
+> The world will load before your custom biome registers.
+> If you have a spawn area with your custom biome load before, then it will fail and default back to whatever vanilla decides.
+
 ## Docs:
 - Register a custom biome using the [**biome definition registration section**](https://skripthub.net/docs/?id=13000) in the [**registry registration structure**](https://skripthub.net/docs/?id=13061)
 - Apply some nice effects to your biome using the [**biome effects section**](https://skripthub.net/docs/?id=12999) in the biome definition `effects` section.
