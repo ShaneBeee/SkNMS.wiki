@@ -239,7 +239,9 @@ registry registration:
 <details>
   <summary>Visual Sample</summary>
 
-<img width="966" alt="Screenshot 2025-01-25 at 11 34 48 AM" src="https://github.com/user-attachments/assets/b4dd28eb-d5bb-4d63-bc0d-481d11a79f53" />
+<img width="966" alt="Screenshot 2025-01-28 at 4 09 14 PM" src="https://github.com/user-attachments/assets/cb1afc90-add1-4a3a-8465-3d9b69cbe8c8" />
+<img width="966" alt="Screenshot 2025-01-28 at 4 10 01 PM" src="https://github.com/user-attachments/assets/4f71d15a-3fcb-4083-a30c-6e7c3f3e8807" />
+
 
 </details>
 
