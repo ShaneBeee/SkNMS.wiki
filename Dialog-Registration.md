@@ -11,6 +11,7 @@ Dialogs are sent to players when they log in, so if you create one after you're 
 # Table Of Contents:
 - [**Dialog Types and Entries**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#dialog-types-and-entries)
 - [**Body Format**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#body-format)
+- [**Input Control**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#input-control)
 
 # Dialog Types and Entries:
 There are 5 types of dialogs in Minecraft:
