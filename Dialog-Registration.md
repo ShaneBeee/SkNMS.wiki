@@ -1,5 +1,8 @@
 For more general information, please see [**Dialog**](https://minecraft.wiki/w/Dialog) on McWiki.
 
+> [!CAUTION]
+This page is a work in progress.
+
 Dialogs can be registered in the [**Registry Registration**](https://skripthub.net/docs/?id=13061) structure.  
 Once a dialog is registered into the registry, it cannot be removed. You'd have to delete your code and restart your server.  
 They also cannot be modified once registered, so you'd have to modify your code and restart your server.  
