@@ -30,8 +30,10 @@ If `exit_action` is present, a button for it will appear in the footer, otherwis
 Not covered in SkNMS.
 
 # Dialog Entries:
+Each dialog has a bunch of different entries (referred to as "fields" in Minecraft) that allow you to setup/control the dialog.
+
 ## Base Entries:
-Each dialog has a few entries that are the same between all dialog types
+These entires are used in all of the dialogs.
 
 - `id` = This is the ID used for defining your dialog.   
 Each dialog must have its own unique id.  
