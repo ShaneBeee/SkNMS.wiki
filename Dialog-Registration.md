@@ -3,10 +3,11 @@ For more general information, please see [**Dialog**](https://minecraft.wiki/w/D
 > [!CAUTION]
 This page is a work in progress.
 
-Dialogs can be registered in the [**Registry Registration**](https://skripthub.net/docs/?id=13061) structure.  
-Once a dialog is registered into the registry, it cannot be removed. You'd have to delete your code and restart your server.  
-They also cannot be modified once registered, so you'd have to modify your code and restart your server.  
-Dialogs are sent to players when they log in, so if you create one after you're logged in... re-log.
+> [!IMPORTANT]
+> Dialogs can be registered in the [**Registry Registration**](https://skripthub.net/docs/?id=13061) structure.  
+> Once a dialog is registered into the registry, it cannot be removed. You'd have to delete your code and restart your server.  
+> They also cannot be modified once registered, so you'd have to modify your code and restart your server.  
+> Dialogs are sent to players when they log in, so if you create one after you're logged in... re-log.
 
 # Table Of Contents:
 - [**Dialog Types and Entries**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#dialog-types-and-entries)
