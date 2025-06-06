@@ -166,6 +166,14 @@ Static actions are actions that don't depend on the value of an input field.
 The static actions use [**Click Events**](https://skripthub.net/docs/?id=10770) from SkBee.  
 See [**Static Action Types**](https://minecraft.wiki/w/Dialog#Static_action_types) on McWiki for further details.
 
+### Syntax:
+`add static action button:`
+### Entries:
+- `label` = String/text component labelled on the button.
+- `tooltip` = String/text component to display when button is highlighted or hovered over. [Optional]
+- `width` = Integer value between 1 and 1024 — Width of the button. Defaults to 150. [Optional]
+- `action` = An action to perform when button is clicked. Accepts a [**Click Events**](https://skripthub.net/docs/?id=10770) from SkBee.
+
 ## Dynamic Action Types:
 Can be used in conjunction with input controls.
 See [**Dynamic Action Types**](https://minecraft.wiki/w/Dialog#Dynamic_action_types) on McWiki for further details.
@@ -181,3 +189,12 @@ The class for this has private access... no bueno!
 This method will build a `minecraft:custom` event using all input values.
 All input contents will be sent together inside an NBT Compound Tag, with tag value of each input put under id from key field of that input.  
 As of right now a custom event is called which allows you collect the player, key and NBT data when the action takes place.
+
+#### Syntax:
+`add dynamic action button:`
+#### Entries:
+- `label` = String/text component labelled on the button.
+- `tooltip` = String/text component to display when button is highlighted or hovered over. [Optional]
+- `width` = Integer value between 1 and 1024 — Width of the button. Defaults to 150. [Optional]
+- `id` = The ID that will be referenced in the event. Accepts a string or [**NamespacedKey**](https://skripthub.net/docs/?id=10836) from SkBee.
+- `additions` = Additional NBT data that will be sent to the event, this accepts an NBT Compound.
