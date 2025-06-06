@@ -106,3 +106,24 @@ If the description is present, then it appears next to the right side of the ite
 - `show_tooltip` = If true, item tooltip will show up when item is hovered. Defaults to true. [Optional]
 - `width` = Integer value between 1 and 256 — Horizontal size of element. Defaults to 16. [Optional]
 - `height` = Integer value between 1 and 256 — Vertical size of element. Defaults to 16. [Optional]
+
+
+# Input Control:
+Input controls are used to receive certain information from the players.   
+These informations can be used with the associated key tag, for example, when an action button is clicked, the key can be used to reference information stored on that input control, either when running a command with [macro](https://minecraft.wiki/w/Macro) substitution, or a custom NBT tag sent to the server.
+
+## Common Entries:
+These entries are common to all input types.  
+- `key` = String identifier of value used when submitting data, must be a valid template argument (letters, digits and _).
+- `label` = A string/text component to be displayed to the left of the input.
+
+## Text Control:
+A basic, single line, text input.
+- `width` = Integer value between 1 and 1024 — The width of the input. Defaults to 200. [Optional]
+- `label_visible` = Controls if the label is visible. Defaults to true. [Optional]
+- `initial` = The initial string value of the text input. [Optional]
+- `max_length` = Maximum length of input. Defaults to 32. [Optional]
+- The next two represent `multiline` and if used, must be used together.  
+If present, allows users to input multiple lines, optional object with entries:
+  - `multiline_max_lines` = Positive integer. If present, limits maximum lines.
+  - `multiline_height` = Integer value between 1 and 512 — Height of input.
