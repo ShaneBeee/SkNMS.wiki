@@ -3,6 +3,7 @@ For more general information, please see [**Dialog**](https://minecraft.wiki/w/D
 # Table Of Contents:
 - [**Dialog Types**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#dialog-types)
 - [**Dialog Entries**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#dialog-entries)
+- [**Body Format**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#body-format)
 
 # Dialog Types:
 There are 5 types of dialogs in Minecraft, but SkNMS only covers 4. 
