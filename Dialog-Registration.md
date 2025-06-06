@@ -6,8 +6,7 @@ The also cannot be modified once registered, so you'd have to modify your code a
 Dialogs are sent to players when they log in, so if you create one after you're logged in... re-log.
 
 # Table Of Contents:
-- [**Dialog Types**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#dialog-types)
-- [**Dialog Entries**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#dialog-entries)
+- [**Dialog Types and Entries**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#dialog-types-and-entries)
 - [**Body Format**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#body-format)
 
 # Dialog Types and Entries:
