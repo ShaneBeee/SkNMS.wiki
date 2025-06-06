@@ -29,6 +29,13 @@ Not covered in SkNMS.
 ## Base Entries:
 Each dialog has a few entries that are the same between all dialog types
 
+- `id` = This is the ID used for defining your dialog.   
+Each dialog must have its own unique id.  
+Accepts a string or [**NamespacedKey**](https://skripthub.net/docs/?id=10836).  
+This can be used to retriever you dialog via:
+  - The [**Dialog Command**](https://minecraft.wiki/w/Commands/dialog)
+  - Other dialogs in the dialog list dialog. 
+  - The [**Open Dialog Effect**]()
 - `title` = Screen title. Should be always visible on screen, no matter the specific type (Can use a string or text component/mini message).
 - `external_title` = Name to be used for a button leading to this dialog (for example, on the [pause menu](https://minecraft.wiki/w/Pause_menu)), optional. If not present, title will be used instead. (Can use a string or text component/mini message)
 - `body` = Optional section of body elements or a single body element. See INCLUDE LINK HERE!!!
