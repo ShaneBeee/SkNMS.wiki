@@ -1,39 +1,25 @@
 For more general information, please see [**Dialog**](https://minecraft.wiki/w/Dialog) on McWiki.
 
+Dialogs can be registered in the [**Registry Registration**](https://skripthub.net/docs/?id=13061) structure.  
+Once a dialog is registered into the registry, it cannot be removed. You'd have to delete your code and restart your server.  
+The also cannot be modified once registered, so you'd have to modify your code and restart your server.  
+Dialogs are sent to players when they log in, so if you create one after you're logged in... re-log.
+
 # Table Of Contents:
 - [**Dialog Types**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#dialog-types)
 - [**Dialog Entries**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#dialog-entries)
 - [**Body Format**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#body-format)
 
-# Dialog Types:
-There are 5 types of dialogs in Minecraft, but SkNMS only covers 4. 
-
-## Notice:
-A dialog screen with a single action button in footer, specified by an action button.   
-By default, the exit action (which returns the player back to gameplay) is the same as the action button.
-
-## Confirmation:
-A dialog screen with two action buttons in footer, specified by a YES and NO set of action buttons.  
-By default, the exit action is the no button.
-
-## Multi Action:
-A dialog screen with a scrollable list of action buttons arranged in columns.   
-If an exit_action is present, a button for it will appear in the footer, otherwise the footer is not present.   
-exit_action is also used for the Escape action.
-
-## Dialog List:
-A dialog screen with scrollable list of buttons leading directly to other dialogs, arranged in columns.   
-Titles of those buttons will be taken from `external_title` fields of targeted dialogs.   
-If `exit_action` is present, a button for it will appear in the footer, otherwise the footer is not present.   
-`exit_action` is also used for the Escape action.
-
-## Server Links:
-Not covered in SkNMS.
-
-# Dialog Entries:
-Each dialog has a bunch of different entries (referred to as "fields" in Minecraft) that allow you to setup/control the dialog.
+# Dialog Types and Entries:
+There are 5 types of dialogs in Minecraft:
+- server links (not covered in SkNMS)
+- notice
+- confirmation
+- multi_action
+- dialog_list
 
 ## Base Entries:
+Each dialog has a bunch of different entries (referred to as "fields" in Minecraft) that allow you to setup/control the dialog.  
 These entires are used in all of the dialogs.
 
 - `id` = This is the ID used for defining your dialog.   
@@ -54,19 +40,36 @@ Choices are:
   - "none" = Does nothing, i.e. keeps the current dialog screen open.
   - "wait_for_response " = Replace the current dialog with a "Waiting for Response" screen.
 
-## Notice Entries:
+## Notice:
+A dialog screen with a single action button in footer, specified by an action button.   
+By default, the exit action (which returns the player back to gameplay) is the same as the action button.
+
+### Entries:
 - `action` = Click action. Defaults to button with `gui.ok` label and no action or tooltip. This is a section where you'll use the [**action button effect**]() to add your action.
 
-## Confirmation Entires:
+## Confirmation:
+A dialog screen with two action buttons in footer, specified by a YES and NO set of action buttons.  
+By default, the exit action is the no button.
+
+### Entries:
 - `actions` = Same as Notice above, but you must include 2 actions in this section.   
 The first is used for your "YES" action and the second used for your "NO" action.
 
-## Multi Action Entries:
+## Multi Action:
+A dialog screen with a scrollable list of action buttons arranged in columns.   
+If an exit_action is present, a button for it will appear in the footer, otherwise the footer is not present.   
+exit_action is also used for the Escape action.
+### Entries:
 - `actions` = Similar to above, but you can include as many action buttons in this section as you want.
 - `columns` = Positive integer describing number of columns. Defaults to 2. [Optional]
 - `exit_action` = Action for leaving the dialog. Same as action sections but will only accept one action. [Optional]
 
-## Dialog List Entries:
+## Dialog List:
+A dialog screen with scrollable list of buttons leading directly to other dialogs, arranged in columns.   
+Titles of those buttons will be taken from `external_title` fields of targeted dialogs.   
+If `exit_action` is present, a button for it will appear in the footer, otherwise the footer is not present.   
+`exit_action` is also used for the Escape action.
+### Entries:
 - `dialogs` = A list of strings of previously defined dialogs.   
 Will accept the ID of the other dialogs, whether registered by you or from datapacks.
 - `exit_action` = Action for leaving the dialog. Same as action sections but will only accept one action. [Optional]
