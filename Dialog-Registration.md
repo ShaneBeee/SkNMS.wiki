@@ -30,7 +30,7 @@ This can be used to retriever you dialog via:
   - The [**Open Dialog Effect**]()
 - `title` = Screen title. Should be always visible on screen, no matter the specific type (Can use a string or text component/mini message).
 - `external_title` = Name to be used for a button leading to this dialog (for example, on the [pause menu](https://minecraft.wiki/w/Pause_menu)), optional. If not present, title will be used instead. (Can use a string or text component/mini message)
-- `body` = Optional section of body elements or a single body element. See INCLUDE LINK HERE!!!
+- `body` = Optional section of body elements or a single body element. See [**Body Format**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#body-format)
 - `inputs` = Optional section of input controls. See INCLUDE LINK HERE!!!
 - `can_close_with_escape` = Can dialog be dismissed with Escape key. Defaults to true.
 - `after_action` = An additional operation performed on the dialog after click or submit actions (accepts a string). 
