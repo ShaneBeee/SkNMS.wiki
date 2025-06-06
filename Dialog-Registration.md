@@ -25,7 +25,8 @@ If `exit_action` is present, a button for it will appear in the footer, otherwis
 ## Server Links:
 Not covered in SkNMS.
 
-# Base Entries:
+# Dialog Entries:
+## Base Entries:
 Each dialog has a few entries that are the same between all dialog types
 
 - `title` = Screen title. Should be always visible on screen, no matter the specific type (Can use a string or text component/mini message).
@@ -39,14 +40,21 @@ Choices are:
   - "none" = Does nothing, i.e. keeps the current dialog screen open.
   - "wait_for_response " = Replace the current dialog with a "Waiting for Response" screen.
 
-# Notice Entries:
+## Notice Entries:
 - `action` = Click action. Defaults to button with `gui.ok` label and no action or tooltip. This is a section where you'll use the [**action button effect**]() to add your action.
 
-# Confirmation Entires:
+## Confirmation Entires:
 - `actions` = Same as Notice above, but you must include 2 actions in this section.   
 The first is used for your "YES" action and the second used for your "NO" action.
 
-# Multi Action Entries:
+## Multi Action Entries:
 - `actions` = Similar to above, but you can include as many action buttons in this section as you want.
 - `columns` = Positive integer describing number of columns. Defaults to 2. [Optional]
 - `exit_action` = Action for leaving the dialog. Same as action sections but will only accept one action. [Optional]
+
+## Dialog List Entries:
+- `dialogs` = A list of strings of previously defined dialogs.   
+Will accept the ID of the other dialogs, whether registered by you or from datapacks.
+- `exit_action` = Action for leaving the dialog. Same as action sections but will only accept one action. [Optional]
+- `columns` = Positive integer describing number of columns. Defaults to 2. [Optional]
+- `button_width` = Integer value between 1 and 1024 — Width of the button. Defaults to 150.
