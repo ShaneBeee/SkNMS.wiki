@@ -17,9 +17,9 @@ There are 5 types of dialogs in Minecraft:
 - multi_action
 - dialog_list
 
-## Base Entries:
+## Common Entries:
 Each dialog has a bunch of different entries (referred to as "fields" in Minecraft) that allow you to setup/control the dialog.  
-These entires are used in all of the dialogs.
+These entires are common and can be used in all of the dialogs.
 
 - `id` = This is the ID used for defining your dialog.   
 Each dialog must have its own unique id.  
