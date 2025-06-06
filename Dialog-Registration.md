@@ -38,3 +38,15 @@ Choices are:
   - "close" = Closes the dialog and returns to the previous non-dialog screen (if any).
   - "none" = Does nothing, i.e. keeps the current dialog screen open.
   - "wait_for_response " = Replace the current dialog with a "Waiting for Response" screen.
+
+# Notice Entries:
+- `action` = Click action. Defaults to button with `gui.ok` label and no action or tooltip. This is a section where you'll use the [**action button effect**]() to add your action.
+
+# Confirmation Entires:
+- `actions` = Same as Notice above, but you must include 2 actions in this section.   
+The first is used for your "YES" action and the second used for your "NO" action.
+
+# Multi Action Entries:
+- `actions` = Similar to above, but you can include as many action buttons in this section as you want.
+- `columns` = Positive integer describing number of columns. Defaults to 2. [Optional]
+- `exit_action` = Action for leaving the dialog. Same as action sections but will only accept one action. [Optional]
