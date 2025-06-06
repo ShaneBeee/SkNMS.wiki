@@ -117,7 +117,7 @@ These entries are common to all input types.
 - `key` = String identifier of value used when submitting data, must be a valid template argument (letters, digits and _).
 - `label` = A string/text component to be displayed to the left of the input.
 
-## Text Control:
+## Text Input:
 A basic, single line, text input.
 - `width` = Integer value between 1 and 1024 — The width of the input. Defaults to 200. [Optional]
 - `label_visible` = Controls if the label is visible. Defaults to true. [Optional]
@@ -127,3 +127,32 @@ A basic, single line, text input.
 If present, allows users to input multiple lines, optional object with entries:
   - `multiline_max_lines` = Positive integer. If present, limits maximum lines.
   - `multiline_height` = Integer value between 1 and 512 — Height of input.
+
+## Boolean Input:
+A simple checkbox.
+- `initial` = The initial boolean value of the checkbox. Defaults to false (unchecked).
+- `on_true` = The string value to send when true. Defaults to "true".
+- `on_false` = The string value to send when false. Defaults to "false".
+
+## Single Option Input:
+A preset option selection.  
+It will be present as a button, each time you click the button the text in it will cycle through.
+- `label_visible` = Controls if the label is visible. Defaults to true.
+- `width` = Integer value between 1 and 1024 — The width of the input. Defaults to 200.
+- `options` = A section for adding options.
+### Options:
+#### Syntax:
+`add options entry:`
+#### Entries:
+- `display` = A string/text component for what is displayed as the option.
+- `initial` = Only one option can have this set to true. If true, the option chosen will be the initial one. Defaults to the first option being true, and all others false.
+
+## Number Range Input:
+A number slider.
+- `label_format` = A translation key to be used for building label (first argument is contents of label field, second argument is current value). 
+Defaults to "options.generic_value".
+- `width` = Integer value between 1 and 1024 — The width of the input. Defaults to 200. [Optional]
+- `start` = The minimum number of the slider.
+- `end` = The maximum number of the slider.
+- `step` = Step size (If present, only values of initial+<anyinteger>*step will be allowed. If absent, any value from the range is allowed). [Optional]
+- `initial` = The initial increment value of the slider. Defaults to the middle of the range. [Optional]
