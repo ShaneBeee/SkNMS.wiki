@@ -79,8 +79,23 @@ All dialogs have a list of body elements describing contents between title and a
 ## Plain Message:
 A body element that takes in a string or text component.  
 In SkNMS this is created by a section which will be used in the `body` section of a dialog.  
-Syntax:  
-- `add (text|plain message) body`
-Entries:
+### Syntax:  
+- `add (text|plain message) body:`
+### Entries:
 - `contents` = A string or text component which supports multi lines.
 - `width` = Integer value between 1 and 1024 — Maximum width of message. Defaults to 200.
+
+## Item:
+An item with optional description.   
+It appears like it is in the inventory slot when the mouse hovers over the item.   
+The size does not scale even if width and height are set to other values than the default (wtf is the point of this then??).   
+If the description is present, then it appears next to the right side of the item.
+### Syntax:
+- `add item body:`
+### Entries:
+- `item` = Takes in a single ItemStack/ItemType.
+- `description` = A section that accepts a [plain text]() section to describe the item.
+- `show_decoration` = If true, count and damage bar will be rendered over the item. Defaults to true. [Optional]
+- `show_tooltip` = If true, item tooltip will show up when item is hovered. Defaults to true. [Optional]
+- `width` = Integer value between 1 and 256 — Horizontal size of element. Defaults to 16. [Optional]
+- `height` = Integer value between 1 and 256 — Vertical size of element. Defaults to 16. [Optional]
