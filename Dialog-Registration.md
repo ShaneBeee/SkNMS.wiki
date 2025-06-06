@@ -71,3 +71,16 @@ Will accept the ID of the other dialogs, whether registered by you or from datap
 - `exit_action` = Action for leaving the dialog. Same as action sections but will only accept one action. [Optional]
 - `columns` = Positive integer describing number of columns. Defaults to 2. [Optional]
 - `button_width` = Integer value between 1 and 1024 — Width of the button. Defaults to 150.
+
+# Body Format:
+All dialogs have a list of body elements describing contents between title and actions or inputs.
+
+
+## Plain Message:
+A body element that takes in a string or text component.  
+In SkNMS this is created by a section which will be used in the `body` section of a dialog.  
+Syntax:  
+- `add (text|plain message) body`
+Entries:
+- `contents` = A string or text component which supports multi lines.
+- `width` = Integer value between 1 and 1024 — Maximum width of message. Defaults to 200.
