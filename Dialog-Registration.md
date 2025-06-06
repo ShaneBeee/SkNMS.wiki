@@ -158,3 +158,25 @@ Defaults to "options.generic_value".
 - `end` = The maximum number of the slider.
 - `step` = Step size (If present, only values of initial+<anyinteger>*step will be allowed. If absent, any value from the range is allowed). [Optional]
 - `initial` = The initial increment value of the slider. Defaults to the middle of the range. [Optional]
+
+# Action Format:
+## Static Action Types:
+Static actions are actions that don't depend on the value of an input field.  
+The static actions use [**Click Events**](https://skripthub.net/docs/?id=10770) from SkBee.  
+See [**Static Action Types**](https://minecraft.wiki/w/Dialog#Static_action_types) on McWiki for further details.
+
+## Dynamic Action Types:
+Can be used in conjunction with input controls.
+See [**Dynamic Action Types**](https://minecraft.wiki/w/Dialog#Dynamic_action_types) on McWiki for further details.
+
+### Dynamic Run Command:
+Currently not implemented in SkNMS.   
+The class for this has private access... no bueno!
+
+### Dynamic Custom:
+> [!WARNING]
+> This may change based on how Paper/Adventure handles this in the future.  
+
+This method will build a `minecraft:custom` event using all input values.
+All input contents will be sent together inside an NBT Compound Tag, with tag value of each input put under id from key field of that input.  
+As of right now a custom event is called which allows you collect the player, key and NBT data when the action takes place.
