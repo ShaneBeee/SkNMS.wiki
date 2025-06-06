@@ -44,7 +44,8 @@ A dialog screen with a single action button in footer, specified by an action bu
 By default, the exit action (which returns the player back to gameplay) is the same as the action button.
 
 ### Entries:
-- `action` = Click action. Defaults to button with `gui.ok` label and no action or tooltip. This is a section where you'll use the [**action button effect**]() to add your action.
+- `action` = Click action. Defaults to button with `gui.ok` label and no action or tooltip.   
+This is a section where you'll use the [**action button section**]() to add your action[s].
 
 ## Confirmation:
 A dialog screen with two action buttons in footer, specified by a YES and NO set of action buttons.  
