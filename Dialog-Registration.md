@@ -94,7 +94,7 @@ If the description is present, then it appears next to the right side of the ite
 - `add item body:`
 ### Entries:
 - `item` = Takes in a single ItemStack/ItemType.
-- `description` = A section that accepts a [plain text]() section to describe the item.
+- `description` = A section that accepts a [plain message](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#plain-message) section to describe the item.
 - `show_decoration` = If true, count and damage bar will be rendered over the item. Defaults to true. [Optional]
 - `show_tooltip` = If true, item tooltip will show up when item is hovered. Defaults to true. [Optional]
 - `width` = Integer value between 1 and 256 — Horizontal size of element. Defaults to 16. [Optional]
