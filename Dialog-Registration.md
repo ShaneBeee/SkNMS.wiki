@@ -51,7 +51,7 @@ By default, the exit action (which returns the player back to gameplay) is the s
 
 ### Entries:
 - `action` = Click action. Defaults to button with `gui.ok` label and no action or tooltip.   
-This is a section where you'll use the [**action button section**]() to add your action[s].
+This is a section where you'll use an [**aAction Format Section**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#action-format) to add your action[s].
 
 ## Confirmation:
 A dialog screen with two action buttons in footer, specified by a YES and NO set of action buttons.  
@@ -59,14 +59,15 @@ By default, the exit action is the no button.
 
 ### Entries:
 - `actions` = Same as Notice above, but you must include 2 actions in this section.   
-The first is used for your "YES" action and the second used for your "NO" action.
+The first is used for your "YES" action and the second used for your "NO" action.  
+Accepts [**Action Format Sections**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#action-format)
 
 ## Multi Action:
 A dialog screen with a scrollable list of action buttons arranged in columns.   
 If an exit_action is present, a button for it will appear in the footer, otherwise the footer is not present.   
 exit_action is also used for the Escape action.
 ### Entries:
-- `actions` = Similar to above, but you can include as many action buttons in this section as you want.
+- `actions` = Similar to above, but you can include as many [action buttons[(https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#action-format) in this section as you want.
 - `columns` = Positive integer describing number of columns. Defaults to 2. [Optional]
 - `exit_action` = Action for leaving the dialog. Same as action sections but will only accept one action. [Optional]
 
