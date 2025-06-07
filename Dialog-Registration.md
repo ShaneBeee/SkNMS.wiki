@@ -14,6 +14,7 @@ This page is a work in progress.
 - [**Body Format**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#body-format)
 - [**Input Control**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#input-control)
 - [**Action Format**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#action-format)
+- [**Examples**](https://github.com/ShaneBeee/SkriptSnippets/tree/master/snippets/dialog)
 
 # Dialog Types and Entries:
 There are 5 types of dialogs in Minecraft:
