@@ -10,10 +10,10 @@ This page is a work in progress.
 > Dialogs are sent to players when they log in, so if you create one after you're logged in... re-log.
 
 # Table Of Contents:
-- [**Dialog Types and Entries**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#dialog-types-and-entries)
-- [**Body Format**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#body-format)
-- [**Input Control**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#input-control)
-- [**Action Format**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#action-format)
+- [**Dialog Types and Entries**](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#dialog-types-and-entries)
+- [**Body Format**](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#body-format)
+- [**Input Control**](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#input-control)
+- [**Action Format**](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#action-format)
 - [**Examples**](https://github.com/ShaneBeee/SkriptSnippets/tree/master/snippets/dialog)
 
 # Dialog Types and Entries:
@@ -37,7 +37,7 @@ This can be used to retriever you dialog via:
   - The [**Open Dialog Effect**]()
 - `title` = Screen title. Should be always visible on screen, no matter the specific type (Can use a string or text component/mini message).
 - `external_title` = Name to be used for a button leading to this dialog (for example, on the [pause menu](https://minecraft.wiki/w/Pause_menu)), optional. If not present, title will be used instead. (Can use a string or text component/mini message)
-- `body` = Optional section of body elements or a single body element. See [**Body Format**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#body-format)
+- `body` = Optional section of body elements or a single body element. See [**Body Format**](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#body-format)
 - `inputs` = Optional section of input controls. See INCLUDE LINK HERE!!!
 - `can_close_with_escape` = Can dialog be dismissed with Escape key. Defaults to true.
 - `after_action` = An additional operation performed on the dialog after click or submit actions (accepts a string). 
@@ -54,7 +54,7 @@ By default, the exit action (which returns the player back to gameplay) is the s
 `register [new] notice dialog:`
 ### Entries:
 - `action` = Click action. Defaults to button with `gui.ok` label and no action or tooltip.   
-This is a section where you'll use an [**aAction Format Section**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#action-format) to add your action[s].
+This is a section where you'll use an [**aAction Format Section**](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#action-format) to add your action[s].
 
 ## Confirmation:
 A dialog screen with two action buttons in footer, specified by a YES and NO set of action buttons.  
@@ -65,7 +65,7 @@ By default, the exit action is the no button.
 ### Entries:
 - `actions` = Same as Notice above, but you must include 2 actions in this section.   
 The first is used for your "YES" action and the second used for your "NO" action.  
-Accepts [**Action Format Sections**](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#action-format)
+Accepts [**Action Format Sections**](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#action-format)
 
 ## Multi Action:
 A dialog screen with a scrollable list of action buttons arranged in columns.   
@@ -74,7 +74,7 @@ exit_action is also used for the Escape action.
 ### Syntax:
 `register [new] multi action dialog:`
 ### Entries:
-- `actions` = Similar to above, but you can include as many [action buttons[(https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#action-format) in this section as you want.
+- `actions` = Similar to above, but you can include as many [action buttons[(https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#action-format) in this section as you want.
 - `columns` = Positive integer describing number of columns. Defaults to 2. [Optional]
 - `exit_action` = Action for leaving the dialog. Same as action sections but will only accept one action. [Optional]
 
@@ -113,7 +113,7 @@ If the description is present, then it appears next to the right side of the ite
 - `add item body:`
 ### Entries:
 - `item` = Takes in a single ItemStack/ItemType.
-- `description` = A section that accepts a [plain message](https://github.com/ShaneBeee/SkNMS/wiki/Dialog-Registration#plain-message) section to describe the item.
+- `description` = A section that accepts a [plain message](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#plain-message) section to describe the item.
 - `show_decoration` = If true, count and damage bar will be rendered over the item. Defaults to true. [Optional]
 - `show_tooltip` = If true, item tooltip will show up when item is hovered. Defaults to true. [Optional]
 - `width` = Integer value between 1 and 256 — Horizontal size of element. Defaults to 16. [Optional]
