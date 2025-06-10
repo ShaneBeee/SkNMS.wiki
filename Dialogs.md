@@ -10,11 +10,17 @@ This page is a work in progress.
 > Dialogs are sent to players when they log in, so if you create one after you're logged in... re-log.
 
 # Table Of Contents:
+- [**Usage**](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#usage)
 - [**Dialog Types and Entries**](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#dialog-types-and-entries)
 - [**Body Format**](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#body-format)
 - [**Input Control**](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#input-control)
 - [**Action Format**](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#action-format)
 - [**Examples**](https://github.com/ShaneBeee/SkriptSnippets/tree/master/snippets/dialog)
+
+# Usage:
+Dialogs can be used in 2 ways:
+1) Static: Create and register in the `registry registration` structure, which you can then use the `open dialog` effect to open them to players. This is similar to how Datapacks work.
+2) Dynamic: Create and open dialogs on the fly. This is useful if your action buttons/bodies/inputs need to change per player or based on any other values.
 
 # Dialog Types and Entries:
 There are 5 types of dialogs in Minecraft:
