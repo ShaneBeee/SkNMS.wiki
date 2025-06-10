@@ -34,13 +34,6 @@ There are 5 types of dialogs in Minecraft:
 Each dialog has a bunch of different entries (referred to as "fields" in Minecraft) that allow you to setup/control the dialog.  
 These entires are common and can be used in all of the dialogs.
 
-- `id` = This is the ID used for defining your dialog.   
-Each dialog must have its own unique id.  
-Accepts a string or [**NamespacedKey**](https://skripthub.net/docs/?id=10836).  
-This can be used to retriever you dialog via:
-  - The [**Dialog Command**](https://minecraft.wiki/w/Commands/dialog)
-  - Other dialogs in the dialog list dialog. 
-  - The [**Open Dialog Effect**]()
 - `title` = Screen title. Should be always visible on screen, no matter the specific type (Can use a string or text component/mini message).
 - `external_title` = Name to be used for a button leading to this dialog (for example, on the [pause menu](https://minecraft.wiki/w/Pause_menu)), optional. If not present, title will be used instead. (Can use a string or text component/mini message)
 - `body` = Optional section of body elements or a single body element. See [**Body Format**](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#body-format)
@@ -57,7 +50,8 @@ A dialog screen with a single action button in footer, specified by an action bu
 By default, the exit action (which returns the player back to gameplay) is the same as the action button.
 
 ### Syntax:
-`register [new] notice dialog:`
+Static = `register [new] notice dialog with id %string/namespacedkey%:`   
+Dynamic = `open [new] notice dialog to %players%:`
 ### Entries:
 - `action` = Click action. Defaults to button with `gui.ok` label and no action or tooltip.   
 This is a section where you'll use an [**aAction Format Section**](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#action-format) to add your action[s].
@@ -67,7 +61,8 @@ A dialog screen with two action buttons in footer, specified by a YES and NO set
 By default, the exit action is the no button.
 
 ### Syntax:
-`register [new] confirmation dialog:`
+Static = `register [new] confirmation dialog with id %string/namespacedkey%:`   
+Dynamic = `open [new] confirmation dialog to %players%:`
 ### Entries:
 - `actions` = Same as Notice above, but you must include 2 actions in this section.   
 The first is used for your "YES" action and the second used for your "NO" action.  
@@ -78,7 +73,8 @@ A dialog screen with a scrollable list of action buttons arranged in columns.
 If an exit_action is present, a button for it will appear in the footer, otherwise the footer is not present.   
 exit_action is also used for the Escape action.
 ### Syntax:
-`register [new] multi action dialog:`
+Static = `register [new] multi action dialog with id %string/namespacedkey%:`   
+Dynamic = `open [new] multi action dialog to %players%:`
 ### Entries:
 - `actions` = Similar to above, but you can include as many [action buttons[(https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#action-format) in this section as you want.
 - `columns` = Positive integer describing number of columns. Defaults to 2. [Optional]
@@ -90,7 +86,8 @@ Titles of those buttons will be taken from `external_title` fields of targeted d
 If `exit_action` is present, a button for it will appear in the footer, otherwise the footer is not present.   
 `exit_action` is also used for the Escape action.
 ### Syntax:
-`register [new] dialog list dialog:`
+Static = `register [new] dialog list dialog with id %string/namespacedkey%:`   
+Dynamic = `open [new] dialog list dialog to %players%:`
 ### Entries:
 - `dialogs` = A list of strings of previously defined dialogs.   
 Will accept the ID of the other dialogs, whether registered by you or from datapacks.
