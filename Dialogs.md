@@ -3,12 +3,6 @@ For more general information, please see [**Dialog**](https://minecraft.wiki/w/D
 > [!CAUTION]
 This page is a work in progress.
 
-> [!IMPORTANT]
-> Dialogs can be registered in the [**Registry Registration**](https://skripthub.net/docs/?id=13061) structure.  
-> Once a dialog is registered into the registry, it cannot be removed. You'd have to delete your code and restart your server.  
-> They also cannot be modified once registered, so you'd have to modify your code and restart your server.  
-> Dialogs are sent to players when they log in, so if you create one after you're logged in... re-log.
-
 # Table Of Contents:
 - [**Usage**](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#usage)
 - [**Dialog Types and Entries**](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#dialog-types-and-entries)
@@ -19,8 +13,11 @@ This page is a work in progress.
 
 # Usage:
 Dialogs can be used in 2 ways:
-1) Static: Create and register in the `registry registration` structure, which you can then use the `open dialog` effect to open them to players. This is similar to how Datapacks work.
-2) Dynamic: Create and open dialogs on the fly. This is useful if your action buttons/bodies/inputs need to change per player or based on any other values.
+1) Static: Create and register in the `registry registration` structure, which you can then use the `open dialog` effect to open them to players.   
+This is similar to how Datapacks work.   
+Once registered, they cannot be changed/removed without a server restart. 
+2) Dynamic: Create and open dialogs on the fly.    
+This is useful if your action buttons/bodies/inputs need to change per player or any other reason.
 
 # Dialog Types and Entries:
 There are 5 types of dialogs in Minecraft:
