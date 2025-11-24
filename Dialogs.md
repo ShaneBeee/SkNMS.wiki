@@ -73,7 +73,7 @@ exit_action is also used for the Escape action.
 Static = `register [new] multi action dialog with id %string/namespacedkey%:`   
 Dynamic = `open [new] multi action dialog to %players%:`
 ### Entries:
-- `actions` = Similar to above, but you can include as many [action buttons[(https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#action-format) in this section as you want.
+- `actions` = Similar to above, but you can include as many [action buttons](https://github.com/ShaneBeee/SkNMS/wiki/Dialogs#action-format) in this section as you want.
 - `columns` = Positive integer describing number of columns. Defaults to 2. [Optional]
 - `exit_action` = Action for leaving the dialog. Same as action sections but will only accept one action. [Optional]
 
